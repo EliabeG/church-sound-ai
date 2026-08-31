@@ -1,0 +1,42 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+
+# Reproducible outputs and machine-specific caches
+**/build/
+.kotlin/
+*.hprof
+*.log
+*.apk
+*.aab
+*.apks
+*.dex
+*.class
+.DS_Store
+Thumbs.db
+
+# Local configuration, credentials, signing material and device data
+.env
+.env.*
+!.env.example
+**/local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+google-services.json
+*.db
+*.db-shm
+*.db-wal
+
+# This historical capture is of an unrelated app, not Church Sound AI.
+/.codex-pink-final-ready.png
